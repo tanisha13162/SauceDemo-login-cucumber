@@ -1,0 +1,433 @@
+[
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "saucedemo-login-scenarios;login-test-with-different-credentials",
+        "keyword": "Scenario Outline",
+        "line": 12,
+        "name": "Login test with different credentials",
+        "steps": [
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "user opens the SauceDemo login page",
+            "match": {
+              "location": "step-definitions\\loginSteps.js:9"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 4587939300
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 5,
+            "name": "user enters username \"standard_user\"",
+            "match": {
+              "location": "step-definitions\\loginSteps.js:15"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 158095900
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 6,
+            "name": "user enters password \"secret_sauce\"",
+            "match": {
+              "location": "step-definitions\\loginSteps.js:19"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 111935800
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 7,
+            "name": "user clicks login",
+            "match": {
+              "location": "step-definitions\\loginSteps.js:23"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 102115899
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 8,
+            "name": "\"products page\" should be displayed",
+            "match": {
+              "location": "step-definitions\\loginSteps.js:27"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 19134000
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 146902700
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "saucedemo-login-scenarios;login-test-with-different-credentials",
+        "keyword": "Scenario Outline",
+        "line": 13,
+        "name": "Login test with different credentials",
+        "steps": [
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "user opens the SauceDemo login page",
+            "match": {
+              "location": "step-definitions\\loginSteps.js:9"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2938023000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 5,
+            "name": "user enters username \"standard_user\"",
+            "match": {
+              "location": "step-definitions\\loginSteps.js:15"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 142925799
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 6,
+            "name": "user enters password \"wrong_pass\"",
+            "match": {
+              "location": "step-definitions\\loginSteps.js:19"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 101535900
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 7,
+            "name": "user clicks login",
+            "match": {
+              "location": "step-definitions\\loginSteps.js:23"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 78908800
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 8,
+            "name": "\"error message\" should be displayed",
+            "match": {
+              "location": "step-definitions\\loginSteps.js:27"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 21097299
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 144592500
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "saucedemo-login-scenarios;login-test-with-different-credentials",
+        "keyword": "Scenario Outline",
+        "line": 14,
+        "name": "Login test with different credentials",
+        "steps": [
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "user opens the SauceDemo login page",
+            "match": {
+              "location": "step-definitions\\loginSteps.js:9"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2855250000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 5,
+            "name": "user enters username \"wrong_user\"",
+            "match": {
+              "location": "step-definitions\\loginSteps.js:15"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 157828300
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 6,
+            "name": "user enters password \"secret_sauce\"",
+            "match": {
+              "location": "step-definitions\\loginSteps.js:19"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 97719499
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 7,
+            "name": "user clicks login",
+            "match": {
+              "location": "step-definitions\\loginSteps.js:23"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 79878900
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 8,
+            "name": "\"error message\" should be displayed",
+            "match": {
+              "location": "step-definitions\\loginSteps.js:27"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 20888999
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 125456000
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "saucedemo-login-scenarios;login-test-with-different-credentials",
+        "keyword": "Scenario Outline",
+        "line": 15,
+        "name": "Login test with different credentials",
+        "steps": [
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "user opens the SauceDemo login page",
+            "match": {
+              "location": "step-definitions\\loginSteps.js:9"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2924626299
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 5,
+            "name": "user enters username \"locked_out_user\"",
+            "match": {
+              "location": "step-definitions\\loginSteps.js:15"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 159169100
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 6,
+            "name": "user enters password \"secret_sauce\"",
+            "match": {
+              "location": "step-definitions\\loginSteps.js:19"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 95872699
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 7,
+            "name": "user clicks login",
+            "match": {
+              "location": "step-definitions\\loginSteps.js:23"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 86802900
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 8,
+            "name": "\"locked user error\" should be displayed",
+            "match": {
+              "location": "step-definitions\\loginSteps.js:27"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 25968799
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 79780200
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "saucedemo-login-scenarios;login-test-with-different-credentials",
+        "keyword": "Scenario Outline",
+        "line": 16,
+        "name": "Login test with different credentials",
+        "steps": [
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "user opens the SauceDemo login page",
+            "match": {
+              "location": "step-definitions\\loginSteps.js:9"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2864471800
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 5,
+            "name": "user enters username \"\"",
+            "match": {
+              "location": "step-definitions\\loginSteps.js:15"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 53637999
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 6,
+            "name": "user enters password \"\"",
+            "match": {
+              "location": "step-definitions\\loginSteps.js:19"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 33532000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 7,
+            "name": "user clicks login",
+            "match": {
+              "location": "step-definitions\\loginSteps.js:23"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 83669900
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 8,
+            "name": "\"username required message\" should be displayed",
+            "match": {
+              "location": "step-definitions\\loginSteps.js:27"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 29733100
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 69121400
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      }
+    ],
+    "id": "saucedemo-login-scenarios",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "SauceDemo Login Scenarios",
+    "tags": [],
+    "uri": "features\\login.feature"
+  }
+]
